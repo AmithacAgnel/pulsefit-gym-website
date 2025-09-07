@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Login — PulseFit Gym</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="https://via.placeholder.com/60x60?text=Logo" alt="Logo" class="logo">
+      <h1>PulseFit Gym</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="plans.html">Membership Plans</a>
+      <a href="contact.html">Contact</a>
+      <a href="signup.html" class="cta">Sign Up</a>
+    </nav>
+  </header>
+
+  <main class="container narrow">
+    <h2>Member login</h2>
+    <form class="form" onsubmit="event.preventDefault(); alert('Demo: logged in');">
+      <label>Email<input type="email" required></label>
+      <label>Password<input type="password" required></label>
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div>© 2025 PulseFit Gym</div>
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
